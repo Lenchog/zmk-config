@@ -37,27 +37,21 @@
             #binding-cells = <0>;
             defaults = <&kp LSHIFT>;
             bindings =
-                <&kp H>,
-                <&kp S>,
-                <&kp COMMA>,
-                <&kp E>,
-                <&kp T>,
-                <&kp R>,
-                <&kp S>,
-                <&kp E>,
-                <&kp T>,
-                <&kp F>,
+                <&kp APOS>,
+                <&kp A>,
+                <&kp B>,
                 <&kp L>,
+                <&kp H>,
                 <&kp M>,
                 <&kp O>,
                 <&kp R>,
-                <&kp P>,
-                <&kp C>,
-                <&kp N>,
+                <&kp U>,
+                <&kp w>,
+                <&kp Y>,
                 <&kp SPACE>;
 
             max-delay-ms = <200>;
-            antecedents = <W G Y U P APOS S E T F L M O R P C N LSHIFT>;
+            antecedents = <S U L L E P S U T L U L S LSHIFT>;
         };
     };
     conditional_layers {
@@ -74,18 +68,18 @@
             bindings = <
         //╭──────────┬──────────┬──────────┬──────────┬──────────╮   ╭──────────┬──────────┬──────────┬──────────┬──────────╮
 				//  0          1          2          3          4              5          6          7          8          9
-            &kp Q      &kp G      &kp D      &kp F      &kp V       &kp Z      &kp L      &kp U      &kp O      &kp Y
+            &kp X      &kp K      &kp L      &kp C      &kp P       &kp Z      &kp Y      &kp O      &kp H      &kp COMMA
         //├──────────┼──────────┼──────────┼──────────┼──────────┤   ├──────────┼──────────┼──────────┼──────────┼──────────┤
 				//  10         11         12         13         14             15         16         17         18         19
-            &kp N      &kp S      &kp T      &kp H      &kp M          &kp APOS   &kp R      &kp E      &kp A      &kp I
+            &kp N      &kp T      &kp R      &kp D      &kp M          &kp APOS   &kp S      &kp A      &kp E      &kp I
         //├──────────┼──────────┼──────────┼──────────┼──────────┤   ├──────────┼──────────┼──────────┼──────────┼──────────┤
 				//  20         21         22         23         24             25         26         27         28         29
-            &kp B      &kp C      &kp P      &kp W      &kp K          &kp X      &kp J      &kp SEMI   &kp DOT    &kp COMMA
+            &kp B      &kp V      &kp J      &kp G      &kp W          &kp Q      &kp F      &kp U     &kp SEMI    &kp DOT
         //╰──────────┴──────────┴──────────┼──────────┼──────────┤   ├──────────┼──────────┼──────────┴──────────┴──────────╯
 				//                                   30         31            32          33
                                              &mo 1      &kp SPACE     &magic      &mo 2
         //                                 ╰──────────┴──────────╯   ╰──────────┴──────────╯
-            >;
+            >
         };
 
         left_layer {
